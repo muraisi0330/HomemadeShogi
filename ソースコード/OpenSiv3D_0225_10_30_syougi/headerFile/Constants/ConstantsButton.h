@@ -15,9 +15,9 @@ constexpr RectF ReturnToHomeButtonRect = RectF(Arg::center(RestartButtonX, Resta
 
 // 成りダイアログ関連定数
 constexpr int32 PromoteDialogX = 710;         // 成りダイアログX座標
-constexpr int32 PromoteDialogY = 420;         // 成りダイアログY座標
-constexpr int32 PromoteDialogFontY = 350;	  // 成りダイアログフォントY座標
-constexpr Point PromoteYesButton = { 710,400 };//成りのボタンで決定X座標
+constexpr int32 PromoteDialogY = 430;         // 成りダイアログY座標
+constexpr int32 PromoteDialogFontY = 370;	  // 成りダイアログフォントY座標
+constexpr Point PromoteYesButton = { 710,430 };//成りのボタンで決定座標
 constexpr int32 PromoteButtonGap = 50;// 成りのボタンで決定とキャンセルの間隔
 constexpr Point PromoteButtonSize = { 100 ,40 };// 成りのボタンで決定とキャンセルのサイズ
 constexpr RectF PromoteYesButtonRect = RectF(Arg::center(PromoteYesButton), PromoteButtonSize);// 成りのボタンで決定Rect
@@ -61,4 +61,9 @@ const RectF RedCapturedPieceMoveButtonRect(Arg::center(CapturedPieceMoveButton.x
 const RectF BlueCapturedPieceMoveButtonRight(Arg::center(CapturedPieceMoveButton.x + CapturedPieceMoveButtonXAdjust, CapturedPieceMoveButton.y + CapturedPieceMoveButtonYAdjust), CapturedPieceMoveButtonButtonSize);// 持ち駒右移動ボタンRect
 const RectF BlueCapturedPieceMoveButtonRect(Arg::center(CapturedPieceMoveButton.x - CapturedPieceMoveButtonXAdjust, CapturedPieceMoveButton.y + CapturedPieceMoveButtonYAdjust), CapturedPieceMoveButtonButtonSize);// 持ち駒左移動ボタンRect
 
+
+//辞めるボタン
+constexpr Point QuitButton = { 650, 270 };// シーン移動ボタンのX座標
+constexpr Point QuitButtonSize = { 100,40 };// シーン移動ボタンのサイズ
+const RectF QuitButtonRect(QuitButton, QuitButtonSize);// シーン移動ボタンRect
 

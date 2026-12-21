@@ -183,7 +183,10 @@ bool GUIController::LicenseButton() {
 	if (!LicenseButtonRect.leftClicked())return false;
 	return true;
 }
-
+bool GUIController::QuitButton() {
+	if (!QuitButtonRect.leftClicked())return false;
+	return true;
+}
 
 double GUIController::DrawEffectVolumeControl(double EffectVolume)
 {

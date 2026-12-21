@@ -43,6 +43,11 @@ void GameScene::update() {
 		getData().soundManager.StopBGM();
 		changeScene(SceneState::Start, 0s);
 	}
+	if (getData().controller.QuitButton())
+	{
+		getData().soundManager.StopBGM();
+		changeScene(SceneState::Start, 0s);
+	}
 
 }
 

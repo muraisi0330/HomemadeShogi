@@ -31,6 +31,7 @@ public:
 	bool StartSceneMoveButton();// ホームシーン移動ボタン
 	bool ButtonToSwitch(RectF button);
 	bool ReturnToHomeButton();
+	bool QuitButton();
 	bool ExitButton();
 	bool LicenseButton();
 

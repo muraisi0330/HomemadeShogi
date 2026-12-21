@@ -48,7 +48,7 @@ constexpr double GotePieceAngle = 180_deg;// 後手の駒の向き
 constexpr Vec2 BackgroundAspectCorrection = { 1.33334 ,1 };// 背景のアスペクト比補正
 
 //掛け軸テクスチャのスケーリング倍率
-constexpr Vec2 KakejikuScale = { 1.3,1 };// 掛け軸テクスチャのスケーリング倍率
+constexpr Vec2 KakejikuScale = { 1.3,0.8 };// 掛け軸テクスチャのスケーリング倍率
 
 
 

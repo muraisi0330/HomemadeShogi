@@ -271,6 +271,7 @@ void GameRenderer::UpdateHUD() const
 	TextureAsset(U"看板").scaled(SignScale).rotated(VerticalSignRotation).drawAt(HUDSign);// 看板の表示
 	FontAsset(U"UnitNameFont")( senteName).drawAt(TextSente);
 	FontAsset(U"UnitNameFont")(goteName).drawAt(TextGote);
+	DrawButton(QuitButtonRect, U"辞める");
 
 	FontAsset(U"UnitNameFont")(U"経過時間").drawAt(ElapsedTimePos);
 	FontAsset(U"UnitNameFont")(U"{:.2f}"_fmt(m_game.GetElapsedTime())).drawAt(ElapsedTimePos.x, ElapsedTimePos.y + ElapsedTimeGap);
